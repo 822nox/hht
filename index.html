@@ -177,10 +177,10 @@ img{max-width:100%;display:block}html{scroll-padding-top:76px;scroll-behavior:sm
 .cgroup{margin-top:44px}
 .cgroup h3{font-size:15px;font-weight:500;color:var(--mute);padding-bottom:12px;border-bottom:1px solid var(--line);letter-spacing:.06em}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
-.cc{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:start;padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--bg);text-decoration:none;color:inherit;transition:border-color .2s,transform .2s,box-shadow .2s}
+.cc{display:flex;flex-direction:column;gap:14px;align-items:stretch;padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--bg);text-decoration:none;color:inherit;transition:border-color .2s,transform .2s,box-shadow .2s}
 a.cc:hover,a.cc:focus-visible{border-color:var(--g);transform:translateY(-2px);box-shadow:0 12px 24px -16px #0f2a1d66;outline:none}
-.cc .ic{width:64px;height:64px;border-radius:10px;background:#f6f3ec;display:grid;place-items:center;overflow:hidden;font-weight:700;color:var(--g);font-size:15px;text-align:center;line-height:1.1}
-.cc .ic img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.cc .ic{height:72px;display:flex;align-items:center;justify-content:flex-start;padding:6px 10px;border-radius:8px;background:#fff;align-self:flex-start;max-width:100%}
+.cc .ic img{height:100%;width:auto;max-width:180px;object-fit:contain}
 .cc b{display:block;font-size:16px}
 .cc p{margin:4px 0 8px;font-size:14px;color:var(--mute);line-height:1.55}
 .cc .go{font-size:13px;color:var(--gt);font-weight:500;white-space:nowrap}
@@ -362,21 +362,21 @@ document.getElementById('fan').innerHTML=P.map((x,i)=>`<figure style="transform:
 
 const G=[
  ["防滑与安全",[
-  {i:"assets/badge1.jpg",n:"英国 BBA 认证",d:"英国建筑产品认证机构 BBA 颁发的 Agrément 证书（编号 04/4174），评估防滑、防火与耐久性，质量保证 10 年。",o:"British Board of Agrément",u:"https://www.bbacerts.co.uk/services/product-certification/bba-agrement-certificate/"},
-  {i:"assets/badge2.jpg",n:"摆锤防滑测试 50+",d:"英国卫生安全局（HSE）首选的地面防滑测试方法。湿态摆锤值 36 以上即为低滑倒风险。",o:"英国卫生安全局 HSE",u:"https://www.hse.gov.uk/slips/"},
-  {t:"UKSRG",n:"英国防滑研究组指南",d:"摆锤测试与表面粗糙度的评估方法，依照英国防滑研究组（UKSRG）发布的指南执行。",o:"UK Slip Resistance Group",u:"https://www.ukslipresistance.org.uk/"}]],
+  {i:"assets/c_bba.png",n:"英国 BBA 认证",d:"英国建筑产品认证机构 BBA 颁发的 Agrément 证书（编号 04/4174），评估防滑、防火与耐久性，质量保证 10 年。",o:"British Board of Agrément",u:"https://www.bbacerts.co.uk/services/product-certification/bba-agrement-certificate/"},
+  {i:"assets/c_50.png",n:"摆锤防滑测试 50+",d:"英国卫生安全局（HSE）首选的地面防滑测试方法。湿态摆锤值 36 以上即为低滑倒风险。",o:"英国卫生安全局 HSE",u:"https://www.hse.gov.uk/slips/"},
+  {i:"assets/c_uksrg.png",n:"英国防滑研究组指南",d:"摆锤测试与表面粗糙度的评估方法，依照英国防滑研究组（UKSRG）发布的指南执行。",o:"UK Slip Resistance Group",u:"https://www.ukslipresistance.org.uk/"}]],
  ["室内空气质量",[
-  {i:"assets/badge0.jpg",n:"室内空气金级认证",d:"Eurofins 的 Indoor Air Comfort Gold，是欧洲 VOC 低排放要求最严格的产品认证之一。",o:"Eurofins 欧陆检测",u:"https://www.eurofins.com/consumer-product-testing/industries/construction-building/indoor-air-comfort/indoor-air-comfort-certification/"},
-  {t:"Floor<br>Score",n:"北美 FloorScore 认证",d:"由 SCS 与美国弹性地板协会（RFCI）共同制定的地板室内空气质量认证，按加州 01350 标准检测。",o:"SCS Global Services",u:"https://www.scsglobalservices.com/services/floorscore"},
-  {t:"AgBB",n:"德国 AgBB 低排放",d:"德国联邦环境署下属委员会制定的建材 VOC 健康评估方案，测试舱检测 28 天。",o:"德国联邦环境署 UBA",u:"https://www.umweltbundesamt.de/en/topics/health/commissions-working-groups/committee-for-health-related-evaluation-of-building"}]],
+  {i:"assets/c_iac.png",n:"室内空气金级认证",d:"Eurofins 的 Indoor Air Comfort Gold，是欧洲 VOC 低排放要求最严格的产品认证之一。",o:"Eurofins 欧陆检测",u:"https://www.eurofins.com/en/consumer-product-testing/construction/indoor-air-comfort-certification/indoor-air-comfort-gold-certification/"},
+  {i:"assets/c_floorscore.png",n:"北美 FloorScore 认证",d:"由 SCS 与美国弹性地板协会（RFCI）共同制定的地板室内空气质量认证，按加州 01350 标准检测。",o:"SCS Global Services",u:"https://zh.scsglobalservices.com/services/floorscore"},
+  {i:"assets/c_uba.png",n:"德国 AgBB 低排放",d:"德国联邦环境署下属委员会制定的建材 VOC 健康评估方案，测试舱检测 28 天。",o:"德国联邦环境署 UBA",u:"https://www.umweltbundesamt.de/en/topics/health/commissions-working-groups/committee-for-health-related-evaluation-of-building"}]],
  ["环保与可持续",[
-  {t:"BRE<br>A+",n:"BRE 绿色指南 A+ 级",d:"英国建筑研究院 BRE 的《绿色建材指南》，按全生命周期环境影响从 A+ 到 E 评级，A+ 为最高。",o:"BRE Group",u:"https://bregroup.com/products/green-guide"},
-  {t:"EPD",n:"EPD 环境产品声明",d:"按 EN 15804 标准发布的环境产品声明，公开产品全生命周期的环境数据。",o:"Institut Bauen und Umwelt（IBU）",u:"https://ibu-epd.com/en/"},
-  {t:"Reco<br>floor",n:"Recofloor 回收计划",d:"保丽与 Altro 在英国发起的旧 PVC 地板回收计划，废料可再生为新地板。",o:"Recofloor",u:"https://www.recofloor.org/"}]],
+  {i:"assets/c_bre.png",n:"BRE 绿色指南 A+ 级",d:"英国建筑研究院 BRE 的《绿色建材指南》，按全生命周期环境影响从 A+ 到 E 评级，A+ 为最高。",o:"BRE Group",u:"https://bregroup.com/products/green-guide"},
+  {i:"assets/c_epd.png",n:"EPD 环境产品声明",d:"按 EN 15804 标准发布的环境产品声明，公开产品全生命周期的环境数据。",o:"Institut Bauen und Umwelt（IBU）",u:"https://ibu-epd.com/en/"},
+  {i:"assets/c_recofloor.png",n:"Recofloor 回收计划",d:"保丽与 Altro 在英国发起的旧 PVC 地板回收计划，废料可再生为新地板。",o:"Recofloor",u:"https://www.recofloor.org/"}]],
  ["品牌与行业",[
-  {i:"assets/badge3.jpg",n:"Polysafe PUR 抗污",d:"保丽独有的通体 PUR 抗污技术，日常拖地即可清洁，节省约 60% 维护费用。",o:"保丽 Polyflor 官网",u:"https://polyflor.com.hk/products/polysafe-standard/"},
-  {t:"RIBA<br>CPD",n:"英国皇家建筑师学会 CPD",d:"保丽的防滑地板课程获英国皇家建筑师学会（RIBA）认可，作为建筑师继续教育内容。",o:"RIBA CPD",u:"https://www.ribacpd.com/"},
-  {i:"assets/badge4.jpg",n:"银龄品标",d:"面向适老化产品的认证标识，适用于养老机构与居家适老化改造。",o:"官网链接待补充",u:""}]]];
+  {i:"assets/c_pur.png",n:"Polysafe PUR 抗污",d:"保丽独有的通体 PUR 抗污技术，日常拖地即可清洁，节省约 60% 维护费用。",o:"保丽 Polyflor 官网",u:"https://polyflor.com.hk/products/polysafe-standard/"},
+  {i:"assets/c_riba.png",n:"英国皇家建筑师学会 CPD",d:"保丽的防滑地板课程获英国皇家建筑师学会（RIBA）认可，作为建筑师继续教育内容。",o:"RIBA CPD",u:"https://www.ribacpd.com/"},
+  {i:"assets/c_yinling.png",n:"银龄品标",d:"面向适老化产品的认证标识，适用于养老机构与居家适老化改造。",o:"官网链接待补充",u:""}]]];
 const esc=t=>t;
 document.getElementById('certs').innerHTML=G.map(([g,L])=>`<div class="cgroup"><h3>${g}</h3><div class="cards">${L.map(c=>{const ic=c.i?`<img src="${c.i}" alt="">`:c.t;const host=c.u?new URL(c.u).hostname.replace('www.',''):'';const inner=`<span class="ic">${ic}</span><span><b>${c.n}</b><p>${c.d}</p><span class="go">${c.u?'查看官网 ↗':'官网待补充'}<small>${c.u?host:''}</small></span></span>`;return c.u?`<a class="cc" href="${c.u}" target="_blank" rel="noopener">${inner}</a>`:`<div class="cc nolink">${inner}</div>`}).join('')}</div></div>`).join('');
 
