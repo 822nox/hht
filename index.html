@@ -439,8 +439,34 @@ footer{background:#222d27;color:#9ea89c}
 .mbar a{font-weight:400;letter-spacing:.1em}
 .mbar .a1{border-width:1px}
 </style>
+
+<style>
+/* 统一色调：全站只用暖白、浅米两种底色，绿色只用在细线、文字和按钮上 */
+:root{--sand:#ece6da}
+.util{background:var(--cream);color:var(--mute);border-bottom:1px solid var(--line)}
+.hero::before{background:linear-gradient(90deg,rgba(38,36,32,.66) 0%,rgba(38,36,32,.36) 45%,rgba(38,36,32,0) 78%)}
+@media(max-width:700px){.hero::before{background:linear-gradient(180deg,rgba(38,36,32,.35),rgba(38,36,32,.78))}}
+.pur .txt{background:var(--cream);color:var(--ink)}
+.pur .lead,.save span{color:var(--mute)!important}.pur ul{color:var(--ink)}
+.row i{background:light-dark(#e4ddd0,#26322b)}.row i span{background:light-dark(#cfc8ba,#4b5a50)}.row.o i span{background:var(--sage)}
+.save b{color:var(--gt)}
+.contact{background:var(--cream);color:var(--ink);border-top:1px solid var(--line)}
+.contact h2,.contact h3{color:var(--ink)}
+.info div{border-bottom:1px solid var(--line)}
+.info span{color:var(--mute)}.info em{color:var(--mute);font-style:italic}
+.qr div{color:var(--mute)}
+.qr i{background:var(--bg);border:1px solid var(--line);color:var(--mute)}
+footer{background:var(--bg);color:var(--mute);border-top:1px solid var(--line)}
+footer img{filter:none}
+.tbd{color:var(--mute);border-color:var(--line);font-style:italic}
+.cc.nolink .go{color:var(--mute)}
+.cert,.scenes,.cases{background:var(--cream)}
+.btn.p,.mbar .a2,.nav .btn{background:#3b4a40}
+.btn.p:hover{background:#2e3b33}
+.pc h3 small{color:var(--gt);border-color:var(--line)}
+</style>
 <div class="mbar"><a class="a1" href="#products">看产品</a><a class="a2" href="#contact">免费咨询报价</a></div>
-<footer><div class="wrap"><img src="assets/lockup_white.png" alt="华昊通 HHT | Polysafe"><span>© 2005–2026 广州华昊通装饰有限公司 · 英国保丽 Polysafe 防滑地板中国总代理</span></div></footer>
+<footer><div class="wrap"><img src="assets/lockup_green.png" alt="华昊通 HHT | Polysafe"><span>© 2005–2026 广州华昊通装饰有限公司 · 英国保丽 Polysafe 防滑地板中国总代理</span></div></footer>
 
 <script>
 {
