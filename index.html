@@ -2,7 +2,8 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#015438">
 <title>华昊通 HHT · 保丽防滑地板</title>
 <meta name="description" content="广州华昊通装饰有限公司，英国保丽 Polysafe 防滑地板中国总代理。英国原装进口，终身防滑，适用于养老机构、医院、住宅卫浴与厨房。">
 <link rel="icon" href="assets/hht_green.png">
@@ -56,6 +57,7 @@ img{max-width:100%;display:block}html{scroll-padding-top:110px;scroll-behavior:s
   <a class="brand" href="#top" aria-label="华昊通 HHT 与 Polysafe"><img src="assets/lockup_green.png" alt="华昊通 HHT | Polysafe" width="177" height="40"></a>
   <nav aria-label="主导航"><a href="#products">产品系列</a><a href="#scenes">应用场景</a><a href="#why">为什么防滑</a><a href="#cert">认证</a><a href="#install">施工</a><a href="#about">关于我们</a></nav>
   <a class="btn p" href="#contact">咨询报价</a>
+  <button class="burger" id="burger" aria-label="打开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></header>
 
 <style>
@@ -84,10 +86,10 @@ img{max-width:100%;display:block}html{scroll-padding-top:110px;scroll-behavior:s
 <style>
 .strip{border-bottom:1px solid var(--line)}
 .strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:30px max(5vw,18px)}
-.strip div{padding:4px 24px;border-left:1px solid var(--line)}.strip div:first-child{border-left:0;padding-left:0}
+.strip .wrap>div{padding:4px 24px;border-left:1px solid var(--line)}.strip .wrap>div:first-child{border-left:0;padding-left:0}
 .strip b{display:block;font-size:clamp(26px,2.6vw,34px);font-weight:800;color:var(--gt);white-space:nowrap;line-height:1.2}
 .strip span{font-size:14px;color:var(--mute)}
-@media(max-width:760px){.strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}.strip div:nth-child(3){border-left:0;padding-left:0}}
+@media(max-width:760px){.strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}.strip .wrap>div:nth-child(3){border-left:0;padding-left:0}}
 </style>
 <section class="strip" aria-label="核心卖点"><div class="wrap">
   <div><b>10 年</b><span>工厂质保，寿命不低于 20 年</span></div>
@@ -120,6 +122,7 @@ img{max-width:100%;display:block}html{scroll-padding-top:110px;scroll-behavior:s
 </style>
 <section class="band" id="products"><div class="wrap">
   <div class="head"><div><h2>产品系列</h2><p class="lead">全部为 Polysafe PUR 通体抗污系列，终身防滑。按场所选型号，我们免费帮您推荐。</p></div><a class="more-link" href="#contact">获取样板与色卡</a></div>
+  <p class="swipe-hint">左右滑动查看 6 个系列 →</p>
   <div class="prods" id="prods"></div>
   <div class="common"><div><b>2.0mm</b>统一厚度</div><div><b>2m × 20m</b>每卷 40㎡</div><div><b>EN 13845</b>耐磨 T 级</div><div><b>BBA 认证</b>10 年工厂质保</div></div>
   <p class="morep"><b>更多系列：</b>Apex / Apex 55（R12 重度防滑，油污厨房、机修车间）、Quicklay（免胶快装）、Mosaic（珠光装饰）。价格为市场零售价，工程项目请联系报价。</p>
@@ -139,6 +142,7 @@ img{max-width:100%;display:block}html{scroll-padding-top:110px;scroll-behavior:s
 </style>
 <section class="scenes band" id="scenes"><div class="wrap">
   <div class="head"><div><h2>应用场景</h2><p class="lead">从养老院到家里的卫生间，哪里怕滑，哪里就适合 Polysafe。</p></div></div>
+  <p class="swipe-hint">左右滑动查看更多场景 →</p>
   <div class="sgrid" id="sgrid"></div>
 </div></section>
 
@@ -314,10 +318,76 @@ footer img{height:30px;width:auto}
     <div class="qr"><div><i>二维码待补充</i>微信咨询</div><div><i>二维码待补充</i>保丽防滑地板 · 视频号</div></div>
   </div>
 </div></section>
+
+<style>
+.burger{display:none}
+.mbar{display:none}
+.swipe-hint{display:none}
+@media(max-width:700px){
+ body{font-size:15px;padding-bottom:64px}
+ .band{padding:44px 18px}
+ h2{font-size:26px}
+ .lead{font-size:15px}
+ .head{margin-bottom:24px}
+ .nav .wrap{flex-wrap:nowrap;padding:10px 16px;gap:10px}
+ .nav .brand img{height:32px}
+ .nav .btn{display:none}
+ .burger{display:grid;gap:5px;margin-left:auto;width:44px;height:44px;place-content:center;background:none;border:0;cursor:pointer}
+ .burger span{display:block;width:22px;height:2px;background:var(--ink);transition:transform .25s,opacity .25s}
+ .nav.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+ .nav.open .burger span:nth-child(2){opacity:0}
+ .nav.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+ .nav nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:light-dark(#fff,#0e1c15);border-bottom:2px solid var(--g);padding:6px 16px 14px;order:initial;width:auto;overflow:visible}
+ .nav.open nav{display:flex}
+ .nav nav a{padding:14px 4px;border-bottom:1px solid var(--line);font-size:16px}
+ .hero{min-height:0}
+ .hero .wrap{padding:56px 18px 40px}
+ .hero h1{font-size:38px}
+ .hero .sub{font-size:16px}
+ .hero .btns .btn{flex:1;justify-content:center;padding:0 12px}
+ .strip .wrap{padding:22px 18px}
+ .strip b{font-size:24px}
+ .swipe-hint{display:block;font-size:13px;color:var(--mute);margin:-12px 0 12px}
+ .prods,.sgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:18px;gap:14px;margin:0 -18px;padding:0 18px 6px;scrollbar-width:none}
+ .prods::-webkit-scrollbar,.sgrid::-webkit-scrollbar{display:none}
+ .prods>.pc{flex:0 0 80%;scroll-snap-align:start}
+ .sgrid>.sc{flex:0 0 72%;scroll-snap-align:start;aspect-ratio:3/4}
+ .common{margin-top:28px}
+ .common div{padding:16px}
+ .morep{font-size:14px}
+ .bignum{font-size:72px;margin-top:14px}
+ .tests b{font-size:22px}
+ .tests div{padding:14px}
+ .cgroup{margin-top:28px}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .cc{padding:14px;gap:10px}
+ .cc .ic{height:52px;padding:4px 6px}
+ .cc .ic img{max-width:120px}
+ .cc b{font-size:14px;line-height:1.35}
+ .cc p{display:none}
+ .cc .go{font-size:13px;margin-top:6px;display:block}
+ .cc .go small{display:none}
+ .pur .txt{padding:40px 18px}
+ .hours{font-size:96px;margin-top:12px}
+ .clist{columns:2;column-gap:16px}
+ .clist li{font-size:13px;padding:9px 0}
+ .about .mark{width:84px;margin-bottom:18px}
+ .yrs{gap:24px}.yrs b{font-size:28px}
+ .contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .qr div{width:calc(50% - 9px)}
+ footer .wrap{padding:20px 18px 24px}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;background:light-dark(#fff,#0e1c15);border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom));gap:8px}
+ .mbar a{min-height:46px;display:flex;align-items:center;justify-content:center;font-weight:600;text-decoration:none;font-size:15px}
+ .mbar .a1{border:2px solid var(--g);color:var(--gt)}
+ .mbar .a2{background:var(--g);color:#fff}
+}
+</style>
+<div class="mbar"><a class="a1" href="#products">看产品</a><a class="a2" href="#contact">免费咨询报价</a></div>
 <footer><div class="wrap"><img src="assets/lockup_white.png" alt="华昊通 HHT | Polysafe"><span>© 2005–2026 广州华昊通装饰有限公司 · 英国保丽 Polysafe 防滑地板中国总代理</span></div></footer>
 
 <script>
 {
+const nv=document.querySelector('.nav'),bg=document.getElementById('burger');bg.addEventListener('click',()=>{const o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o)});nv.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{nv.classList.remove('open');bg.setAttribute('aria-expanded',false)}));
 const P=[
  {id:"standard",n:"Standard PUR",s:"经典碎点 · 摆锤 36+",r:"R10",u:"厨卫干区为主，适合所有室内场所",p:538},
  {id:"quattro",n:"Quattro PUR",s:"赤脚防滑 · 摆锤 50+",r:"R11",u:"淋浴间首选，赤脚测试 Class B 级",p:618},
