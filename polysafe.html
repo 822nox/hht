@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#015438">
+<title>保丽 Polysafe 安全防滑地板 · 华昊通</title>
+<meta name="description" content="英国保丽 Polysafe 安全防滑地板，1915 年创立，英国原装进口，终身防滑。华昊通为中国总代理。">
+<link rel="icon" href="assets/hht_green.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@300;400;600&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
+<style>
+
+/* VOICE: 参考保丽英国官网：干净、留白多、大图说话、直角按钮，像一份建材品牌画册
+   IDEA: 品牌画册——满版实景大图开场，白底分区，图片卡片底部压字
+   PICTURE: 首屏满版医疗养老前台实景，左侧深绿渐变压字
+   COLOUR and TYPE: 品牌绿 #015438、深绿 #023d29、米白 #f6f3ec；Overpass + Noto Sans SC，直角
+   LAYOUT: 绿色细条 + 白色导航，满版首屏，白/米白交替分区，深绿页脚 */
+:root{color-scheme:light dark;--g:#015438;--gd:#023d29;--bg:light-dark(#ffffff,#0e1c15);--cream:light-dark(#f6f3ec,#15261d);--ink:light-dark(#1d2420,#ece8dc);--mute:light-dark(#5d6660,#a9b5ab);--line:light-dark(#e2e4de,#28392f);--gt:light-dark(#015438,#8fc4a5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Overpass","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.2;text-wrap:balance;margin:0;font-weight:700}
+h2{font-size:clamp(30px,3.6vw,44px);letter-spacing:.01em}
+.band{padding:clamp(56px,7vw,110px) max(5vw,18px)}.wrap{max-width:1280px;margin:0 auto}
+.lead{color:var(--mute);max-width:640px;margin:16px 0 0;font-size:17px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.more-link{color:var(--gt);font-weight:600;text-decoration:none;white-space:nowrap;border-bottom:2px solid currentColor;padding-bottom:2px}
+.tbd{display:inline-block;font-size:13px;color:#8a6a24;border:1px dashed #c4a35c;padding:0 6px;margin-left:6px;vertical-align:middle}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 28px;font-weight:600;text-decoration:none;font-size:16px;transition:background .2s,color .2s}
+.btn.p{background:var(--g);color:#fff}.btn.p:hover{background:var(--gd)}
+.btn.w{border:2px solid #fff;color:#fff}.btn.w:hover{background:#fff;color:var(--gd)}
+.btn:focus-visible,a:focus-visible{outline:3px solid #8fc4a5;outline-offset:2px}
+img{max-width:100%;display:block}html{scroll-padding-top:110px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+
+.util{background:var(--g);color:#e3eee7;font-size:13px}
+.util .wrap{display:flex;justify-content:space-between;gap:12px;padding:7px max(5vw,18px);flex-wrap:wrap}
+.util b{font-weight:600;color:#fff}
+@media(max-width:700px){.util .wrap>span:last-child{display:none}}
+.nav{position:sticky;top:0;z-index:20;background:light-dark(#fff,#0e1c15);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;padding:14px max(5vw,18px)}
+.nav .brand img{height:40px;width:auto}
+:root[data-theme=dark] .nav .brand img{filter:brightness(0) invert(1)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .nav .brand img{filter:brightness(0) invert(1)}}
+.nav nav{display:flex;gap:4px;margin-left:auto}
+.nav nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:10px 12px;white-space:nowrap;border-bottom:2px solid transparent}
+.nav nav a:hover{border-color:var(--g);color:var(--gt)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+@media(max-width:1020px){.nav .wrap{flex-wrap:wrap;gap:8px 16px}.nav nav{order:3;width:100%;margin:0;overflow-x:auto}.nav nav a{flex:none}.nav .btn{margin-left:auto}}
+
+
+.hero{position:relative;min-height:min(720px,calc(100vh - 110px));display:flex;align-items:center;color:#fff;background:#1b2b22 url(assets/hero_health.jpg) 72% center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,40,26,.88) 0%,rgba(2,40,26,.62) 42%,rgba(2,40,26,.05) 75%)}
+.hero .wrap{position:relative;width:100%;padding:clamp(56px,8vw,110px) max(5vw,18px)}
+.hero .kick{display:inline-block;font-size:14px;letter-spacing:.18em;color:#cfe2d6;margin-bottom:18px}
+.hero h1{font-size:clamp(40px,6vw,76px);letter-spacing:.04em;max-width:6.6em}
+.hero .sub{font-size:clamp(17px,1.7vw,22px);color:#e1ece5;margin:18px 0 0;max-width:30em}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.pills span{border:1px solid #ffffff80;padding:4px 14px;font-size:14px}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.hero .made{position:absolute;right:max(5vw,18px);bottom:28px;text-align:right;font-size:13px;letter-spacing:.2em;color:#e1ece5}
+.hero .made b{display:block;font-family:"Noto Serif SC",serif;font-size:22px;letter-spacing:.3em;color:#fff}
+@media(max-width:700px){.hero::before{background:linear-gradient(180deg,rgba(2,40,26,.55),rgba(2,40,26,.9))}.hero .made{position:static;text-align:left;margin-top:36px}}
+
+
+.strip{border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:30px max(5vw,18px)}
+.strip .wrap>div{padding:4px 24px;border-left:1px solid var(--line)}.strip .wrap>div:first-child{border-left:0;padding-left:0}
+.strip b{display:block;font-size:clamp(26px,2.6vw,34px);font-weight:800;color:var(--gt);white-space:nowrap;line-height:1.2}
+.strip span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}.strip .wrap>div:nth-child(3){border-left:0;padding-left:0}}
+
+
+.aging .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:start}
+.quote{border-left:2px solid var(--sage);padding:4px 0 4px 22px;margin:26px 0 0}
+.quote p{font-family:"Noto Serif SC",serif;font-size:clamp(19px,1.8vw,23px);margin:0;line-height:1.6}
+.quote cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:8px}
+.policy{margin-top:26px;padding:22px 24px;background:var(--cream)}
+.policy b{display:block;margin-bottom:6px}.policy p{margin:0;font-size:15px;color:var(--mute)}
+.big65{font-family:"Noto Serif SC",serif;font-size:clamp(64px,8vw,104px);font-weight:500;color:var(--sage);line-height:1}
+.big65 small{display:block;margin-top:12px;font-size:.22em;color:var(--ink);font-family:"Noto Sans SC",sans-serif;font-weight:400}
+.vbars{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:end;height:230px;margin-top:30px;border-bottom:1px solid var(--line)}
+.vbars div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:13px}
+.vbars i{display:block;width:100%;max-width:56px;background:light-dark(#d4d8cc,#3e4b42)}
+.vbars div:first-child i{background:var(--sage)}
+.vbars em{font-style:normal;font-size:14px;margin-bottom:6px;white-space:nowrap}
+.vlab{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;text-align:center;font-size:13px;color:var(--mute);margin-top:8px}
+.punch{margin-top:34px;font-family:"Noto Serif SC",serif;font-size:clamp(22px,2.2vw,28px);line-height:1.5}
+.punch span{display:block;font-size:15px;font-family:"Noto Sans SC",sans-serif;color:var(--mute);margin-top:8px}
+@media(max-width:860px){.aging .wrap{grid-template-columns:minmax(0,1fr)}}
+
+
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
+.pc{display:flex;flex-direction:column;color:inherit;text-decoration:none}
+.pc .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--cream)}
+.pc .ph>img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.pc:hover .ph>img{transform:scale(1.04)}
+.pc .chip{position:absolute;left:0;bottom:0;width:76px;height:76px;border:4px solid var(--bg);border-width:4px 4px 0 0;overflow:hidden}
+.pc .chip img{width:100%;height:100%;object-fit:cover}
+.pc .bd{padding:20px 0 0;display:flex;flex-direction:column;flex:1;border-bottom:1px solid var(--line)}
+.pc h3{font-size:21px;font-weight:700;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.pc h3 small{font-size:13px;font-weight:600;color:#fff;background:var(--g);padding:1px 8px;white-space:nowrap}
+.pc .s{font-size:14px;color:var(--mute);margin-top:4px}
+.pc p{margin:10px 0 0;font-size:15px;flex:1}
+.price{display:flex;align-items:baseline;justify-content:space-between;padding:16px 0;font-size:13px;color:var(--mute)}
+.price b{font-size:22px;color:var(--ink);white-space:nowrap;font-weight:800}.price b small{font-size:13px;font-weight:400;color:var(--mute)}
+.common{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:48px;background:var(--cream)}
+.common div{padding:22px 24px;font-size:14px;color:var(--mute);border-left:1px solid var(--line)}.common div:first-child{border-left:0}
+.common b{display:block;color:var(--ink);font-size:18px;font-weight:800}
+.morep{margin-top:18px;font-size:15px;color:var(--mute)}.morep b{color:var(--ink)}
+@media(max-width:980px){.prods{grid-template-columns:repeat(2,minmax(0,1fr))}.common{grid-template-columns:repeat(2,minmax(0,1fr))}.common div:nth-child(3){border-left:0}}
+@media(max-width:600px){.prods{grid-template-columns:minmax(0,1fr)}}
+
+
+.soft .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.soft .tag{display:inline-block;font-size:12px;letter-spacing:.2em;color:var(--mute);border:1px solid var(--line);padding:3px 10px;margin-bottom:16px}
+.feat{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px}
+.feat li{border-top:1px solid var(--line);padding-top:12px;font-size:14px;color:var(--mute)}
+.feat b{display:block;color:var(--ink);font-size:16px;font-weight:500}
+.heat{margin-top:26px;padding:18px 22px;background:var(--cream);font-size:14px;color:var(--mute)}
+.heat b{color:var(--ink);font-weight:500}
+.soft figure{margin:0}.soft figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+.soft .wrap.plain{display:block}
+.sgs-h{font-size:17px;font-family:"Noto Sans SC",sans-serif;font-weight:500;letter-spacing:.1em;margin:56px 0 16px}
+.sgs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--cream)}
+.sgs div{padding:22px 22px;border-left:1px solid var(--line)}.sgs div:first-child{border-left:0}
+.sgs b{display:block;font-family:"Noto Serif SC",serif;font-weight:500;font-size:28px;color:var(--gt);white-space:nowrap}
+.sgs span{display:block;font-size:15px;margin-top:4px}.sgs small{display:block;font-size:12px;color:var(--mute);margin-top:6px}
+.spec{width:100%;border-collapse:collapse;font-size:15px}
+.spec th,.spec td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}
+.spec th{font-weight:500;color:var(--mute);font-size:13px;letter-spacing:.08em;background:var(--cream)}
+.spec td:last-child{color:var(--gt);white-space:nowrap}
+@media(min-width:861px){.spec tbody{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}.spec thead{display:none}.spec tr{display:grid;grid-template-columns:7em 1fr auto}}
+@media(max-width:860px){.sgs{grid-template-columns:1fr 1fr}.sgs div:nth-child(3){border-left:0}.sgs div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:600px){.spec{font-size:13px}.spec th,.spec td{padding:10px 6px}.sgs b{font-size:22px}}
+.cmp2{background:var(--cream)}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--bg);margin-top:8px}
+.vs>div{padding:26px 28px}.vs>div:last-child{border-left:1px solid var(--line)}
+.vs h3{font-size:18px;margin-bottom:12px}.vs ul{list-style:none;margin:0;padding:0}
+.vs li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.vs li em{font-style:normal;color:var(--gt);white-space:nowrap}
+.vs .old li{color:var(--mute)}
+.ba{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.ba figure{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.ba img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.ba figcaption{grid-column:1/-1;font-size:14px;color:var(--mute);padding-top:8px}
+@media(max-width:860px){.soft .wrap,.vs{grid-template-columns:minmax(0,1fr)}.vs>div:last-child{border-left:0;border-top:1px solid var(--line)}.ba{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.ba{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:0 18px;scroll-padding-inline:18px;gap:14px}.ba figure{flex:0 0 86%;scroll-snap-align:start}.feat{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}}
+
+
+.brands{background:var(--cream)}
+.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.bc{background:var(--bg);padding:26px 24px;display:flex;flex-direction:column;gap:10px;border:1px solid transparent}
+.bc .lg{height:56px;display:flex;align-items:center;font-family:"Noto Serif SC",serif;font-size:24px;color:var(--gt);border-bottom:1px solid var(--line);padding-bottom:12px}
+.bc .tags{display:flex;flex-wrap:wrap;gap:6px}.bc .tags span{font-size:12px;border:1px solid var(--line);padding:1px 8px;color:var(--mute)}
+.bc p{margin:0;font-size:14px;color:var(--mute)}.bc p b{color:var(--ink);font-weight:500}
+.bc.soon{border:1px dashed var(--line);background:transparent;justify-content:center;align-items:center;text-align:center;min-height:220px;color:var(--mute)}
+.pick{margin-top:40px;background:var(--bg)}
+.pick h3{font-size:17px;font-family:"Noto Sans SC",sans-serif;font-weight:500;letter-spacing:.1em;padding:20px 24px 0}
+.pick ul{list-style:none;margin:0;padding:8px 24px 18px}
+.pick li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.pick li:last-child{border-bottom:0}.pick li span:last-child{color:var(--gt)}
+@media(max-width:900px){.bgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.bgrid{grid-template-columns:minmax(0,1fr)}.pick li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.bc.qcard{padding:0 0 22px;color:inherit;text-decoration:none;transition:border-color .2s}.bc.qcard:hover{border-color:var(--line)}
+.bc.qcard>img{width:100%;aspect-ratio:16/10;object-fit:cover}.bc.qcard>*:not(img){margin-left:24px;margin-right:24px}
+.bc .lg img{height:34px;width:auto}.bc .more{color:var(--gt)!important;font-size:14px}
+
+
+.qlogo{height:46px;width:auto;margin-bottom:18px}
+.dry{margin-top:14px;font-size:14px;color:var(--mute);border-left:2px solid var(--sage);padding-left:12px}
+.dry b{color:var(--ink);font-weight:500}
+.heat2{margin-top:56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);background:var(--cream);padding:clamp(24px,4vw,44px)}
+.heat2 h3{margin:0 0 10px;font-size:22px}.heat2 p{margin:0 0 10px;font-size:14px;color:var(--mute)}
+.heat2 ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px}
+.heat2 li{border-top:1px solid var(--line);padding-top:10px;font-size:14px;color:var(--mute)}.heat2 li b{display:block;color:var(--ink);font-weight:500;font-size:15px}
+.series{margin-top:56px}
+.series h3,.qgal-h{font-size:17px;font-family:"Noto Sans SC",sans-serif;font-weight:500;letter-spacing:.1em;margin:0 0 16px}
+.srow{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;padding:14px 0;border-top:1px solid var(--line);align-items:start}
+.srow>b{font-weight:500;font-size:15px}.srow>b small{display:block;color:var(--mute);font-weight:300;font-size:12px;letter-spacing:.05em}
+.sw{display:flex;flex-wrap:wrap;gap:12px}
+.sw figure{margin:0;width:84px}.sw img{width:84px;height:84px;object-fit:cover;display:block}
+.sw figcaption{font-size:12px;color:var(--mute);margin-top:4px;font-family:Overpass,sans-serif}
+.qgal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;grid-auto-flow:dense}
+.qgal figure{margin:0;position:relative;overflow:hidden}
+.qgal img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.qgal .t{grid-row:span 2}.qgal .t img{aspect-ratio:auto;height:100%;position:absolute;inset:0}
+.qgal figcaption{position:absolute;left:0;bottom:0;padding:6px 10px;font-size:12px;color:#fff;background:linear-gradient(transparent,rgba(30,28,25,.55));width:100%}
+.qgal-wrap{margin-top:56px}
+@media(max-width:860px){.heat2{grid-template-columns:minmax(0,1fr)}.qgal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.heat2 ul{grid-template-columns:minmax(0,1fr)}.srow{grid-template-columns:minmax(0,1fr);gap:8px}.sw figure{width:calc(25% - 9px)}.sw img{width:100%;height:auto;aspect-ratio:1}
+.qgal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:0 18px;scroll-padding-inline:18px}.qgal figure{flex:0 0 80%;scroll-snap-align:start}.qgal .t img,.qgal img{aspect-ratio:4/3;height:auto}}
+
+
+.scenes{background:var(--cream)}
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sc{position:relative;aspect-ratio:4/3;overflow:hidden;background:#24352c;color:#fff}
+.sc img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.sc:hover img{transform:scale(1.05)}
+.sc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.72))}
+.sc div{position:absolute;left:22px;right:22px;bottom:18px;z-index:1}
+.sc b{display:block;font-size:22px;font-weight:700}.sc span{font-size:14px;color:#e6eee9}
+@media(max-width:900px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sgrid{grid-template-columns:minmax(0,1fr)}}
+
+
+.why .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:center}
+.bignum{font-size:clamp(72px,10vw,128px);font-weight:800;color:var(--gt);line-height:1;margin-top:26px}
+.bars{display:grid;gap:14px}
+.bar{display:grid;grid-template-columns:9em minmax(0,1fr) 3em;gap:14px;align-items:center;font-size:15px}
+.bar i{display:block;height:30px;background:var(--cream)}
+.bar i span{display:block;height:100%;background:light-dark(#a7bdb0,#4f6f5c)}
+.bar.hi i span{background:var(--g)}.bar.hi{font-weight:700}
+.bar em{font-style:normal;font-weight:800;text-align:right}
+.src{font-size:13px;color:var(--mute);margin-top:18px}
+@media(max-width:860px){.why .wrap{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:6.8em minmax(0,1fr) 2.8em;font-size:14px}}
+
+
+.cert{background:var(--cream)}
+.tests{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;background:var(--bg);margin-bottom:8px}
+.tests div{padding:20px 22px;font-size:14px;color:var(--mute);border-left:1px solid var(--line)}.tests div:first-child{border-left:0}
+.tests b{display:block;font-size:26px;font-weight:800;color:var(--gt);white-space:nowrap}
+.cgroup{margin-top:44px}
+.cgroup h3{font-size:18px;font-weight:700;padding-bottom:12px;border-bottom:2px solid var(--g);display:inline-block}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.cc{display:flex;flex-direction:column;gap:14px;padding:22px;background:var(--bg);text-decoration:none;color:inherit;border:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+a.cc:hover,a.cc:focus-visible{border-color:var(--g);box-shadow:0 14px 28px -18px #0f2a1d88;outline:none}
+.cc .ic{height:72px;display:flex;align-items:center;padding:6px 10px;background:#fff;align-self:flex-start;max-width:100%}
+.cc .ic img{height:100%;width:auto;max-width:180px;object-fit:contain}
+.cc b{display:block;font-size:17px}
+.cc p{margin:4px 0 8px;font-size:14px;color:var(--mute);line-height:1.6}
+.cc .go{font-size:14px;color:var(--gt);font-weight:600;white-space:nowrap}
+.cc .go small{font-weight:400;color:var(--mute);margin-left:6px}
+.cc.nolink .go{color:#8a6a24}
+@media(max-width:980px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cards{grid-template-columns:minmax(0,1fr)}.tests{grid-template-columns:repeat(2,minmax(0,1fr))}.tests div:nth-child(3){border-left:0}}
+
+
+.pur{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:520px}
+.pur .img{background:url(assets/room_quattro.jpg) center/cover}
+.pur .txt{background:var(--g);color:#fff;padding:clamp(40px,6vw,90px) clamp(24px,5vw,80px);display:flex;flex-direction:column;justify-content:center}
+.pur .lead{color:#d2e3d8}
+.pur ul{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:10px;color:#e3eee7}
+.pur li{padding-left:22px;position:relative}.pur li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:2px;background:#f6f3ec}
+.rows{margin-top:30px}
+.row{margin-top:14px}.row div{display:flex;justify-content:space-between;gap:8px;font-size:14px;margin-bottom:6px}
+.row i{display:block;height:28px;background:#ffffff1f}.row i span{display:block;height:100%;background:#ffffff5c}
+.row.o i span{background:#f6f3ec}
+.save{display:flex;align-items:baseline;gap:14px;margin-top:20px;flex-wrap:wrap}.save b{font-size:clamp(44px,5vw,60px);line-height:1;font-weight:800;white-space:nowrap}
+@media(max-width:860px){.pur{grid-template-columns:minmax(0,1fr)}.pur .img{min-height:260px}}
+
+
+.inst .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,96px)}
+.hours{font-size:clamp(96px,13vw,170px);font-weight:800;line-height:.9;color:var(--gt);margin-top:26px}
+.hours small{font-size:.24em;margin-left:10px;font-weight:700}
+.reqs{list-style:none;margin:0;padding:0;counter-reset:q;border-top:2px solid var(--g)}
+.reqs li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.reqs li::before{counter-increment:q;content:"0" counter(q);font-weight:800;font-size:20px;color:var(--gt)}
+.reqs b{display:block}.reqs span{color:var(--mute);font-size:15px}
+@media(max-width:860px){.inst .wrap{grid-template-columns:minmax(0,1fr)}}
+
+
+.join .grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.join .grid6>div{padding:28px 26px 28px 0;border-bottom:1px solid var(--line)}
+.join .grid6>div:not(:nth-child(3n+1)){padding-left:26px;border-left:1px solid var(--line)}
+.join em{font-style:normal;font-family:"Noto Serif SC",serif;font-size:28px;color:var(--sage)}
+.join h3{font-size:19px;margin:6px 0 10px}
+.join ul{margin:0;padding:0;list-style:none;font-size:14px;color:var(--mute)}.join li{padding:3px 0}
+.join .cta2{margin-top:34px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+@media(max-width:860px){.join .grid6{grid-template-columns:minmax(0,1fr)}.join .grid6>div,.join .grid6>div:not(:nth-child(3n+1)){padding:22px 0;border-left:0}}
+
+
+.cases{background:var(--cream)}
+.gtabs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 26px;border-bottom:1px solid var(--line)}
+.gtabs button{font:inherit;font-size:15px;background:none;border:0;border-bottom:2px solid transparent;padding:10px 16px;color:var(--mute);cursor:pointer;letter-spacing:.08em;margin-bottom:-1px}
+.gtabs button[aria-selected=true]{color:var(--ink);border-color:var(--g)}
+.gpane{display:none}.gpane.on{display:block}
+.ggrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ggrid figure{margin:0;background:var(--bg)}.ggrid img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.ggrid figcaption{padding:12px 14px 14px;font-size:15px;line-height:1.5}.ggrid figcaption small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.gmore{margin-top:22px;font-size:14px;color:var(--mute);line-height:1.9}.gmore b{color:var(--ink);font-weight:500;margin-right:6px}
+@media(max-width:900px){.ggrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.gtabs{flex-wrap:nowrap;overflow-x:auto;margin:0 -18px 20px;padding:0 18px}.gtabs button{flex:none;padding:10px 12px}
+.ggrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:0 18px;scroll-padding-inline:18px}.ggrid figure{flex:0 0 72%;scroll-snap-align:start}}
+.clist{columns:3 240px;column-gap:40px;margin:0;padding:0;list-style:none}
+.labg{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:220px 220px;gap:10px;margin-top:24px}.labg img{width:100%;height:100%;object-fit:cover}.labg img:first-child{grid-row:span 2}
+@media(max-width:700px){.labg{grid-template-columns:1fr 1fr;grid-template-rows:180px 130px 130px}.labg img:first-child{grid-column:span 2;grid-row:auto}.labg img:last-child{display:none}}
+.clist li{break-inside:avoid;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+
+
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:start}
+.about .mark{width:120px;margin-bottom:28px}
+.about p{margin:14px 0 0}
+.adv{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px}.adv li{font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px}.adv b{display:block;color:var(--ink);font-weight:500;font-size:15px}
+.yrs{display:flex;gap:40px;flex-wrap:wrap;margin-top:30px}
+.yrs b{display:block;font-size:36px;font-weight:800;color:var(--gt);line-height:1.1}.yrs span{font-size:14px;color:var(--mute)}
+.steps{list-style:none;margin:16px 0 0;padding:0;counter-reset:s;border-top:2px solid var(--g)}
+.steps li{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;flex:none;width:32px;height:32px;background:var(--g);color:#fff;font-weight:800;font-size:14px}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+
+
+.contact{background:var(--gd);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,6vw,96px)}
+.info{display:grid;margin-top:24px}
+.info div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid #ffffff26}
+.info span{color:#b9d6c4}.info em{font-style:normal;color:#f0d9a6}
+.qr{display:flex;gap:18px;flex-wrap:wrap;margin-top:24px}
+.qr div{width:150px;text-align:center;font-size:14px;color:#d2e3d8}
+.qr i{display:grid;place-items:center;aspect-ratio:1;background:#f6f3ec;color:#55615a;font-style:normal;font-size:13px;margin-bottom:8px}
+footer{background:#01291b;color:#a9c2b3;font-size:14px}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px max(5vw,18px)}
+footer img{height:30px;width:auto}
+
+
+.burger{display:none}
+.mbar{display:none}
+.swipe-hint{display:none}
+@media(max-width:700px){
+ body{font-size:15px;padding-bottom:64px}
+ .band{padding:44px 18px}
+ h2{font-size:26px}
+ .lead{font-size:15px}
+ .head{margin-bottom:24px}
+ .nav .wrap{flex-wrap:nowrap;padding:10px 16px;gap:10px}
+ .nav .brand img{height:32px}
+ .nav .btn{display:none}
+ .burger{display:grid;gap:5px;margin-left:auto;width:44px;height:44px;place-content:center;background:none;border:0;cursor:pointer}
+ .burger span{display:block;width:22px;height:2px;background:var(--ink);transition:transform .25s,opacity .25s}
+ .nav.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+ .nav.open .burger span:nth-child(2){opacity:0}
+ .nav.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+ .nav nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:light-dark(#fff,#0e1c15);border-bottom:2px solid var(--g);padding:6px 16px 14px;order:initial;width:auto;overflow:visible}
+ .nav.open nav{display:flex}
+ .nav nav a{padding:14px 4px;border-bottom:1px solid var(--line);font-size:16px}
+ .hero{min-height:0}
+ .hero .wrap{padding:56px 18px 40px}
+ .hero h1{font-size:38px}
+ .hero .sub{font-size:16px}
+ .hero .btns .btn{flex:1;justify-content:center;padding:0 12px}
+ .strip .wrap{padding:22px 18px}
+ .strip b{font-size:24px}
+ .swipe-hint{display:block;font-size:13px;color:var(--mute);margin:-12px 0 12px}
+ .prods,.sgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:18px;gap:14px;margin:0 -18px;padding:0 18px 6px;scrollbar-width:none}
+ .prods::-webkit-scrollbar,.sgrid::-webkit-scrollbar{display:none}
+ .prods>.pc{flex:0 0 80%;scroll-snap-align:start}
+ .sgrid>.sc{flex:0 0 72%;scroll-snap-align:start;aspect-ratio:3/4}
+ .common{margin-top:28px}
+ .common div{padding:16px}
+ .morep{font-size:14px}
+ .bignum{font-size:72px;margin-top:14px}
+ .tests b{font-size:22px}
+ .tests div{padding:14px}
+ .cgroup{margin-top:28px}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .cc{padding:14px;gap:10px}
+ .cc .ic{height:52px;padding:4px 6px}
+ .cc .ic img{max-width:120px}
+ .cc b{font-size:14px;line-height:1.35}
+ .cc p{display:none}
+ .cc .go{font-size:13px;margin-top:6px;display:block}
+ .cc .go small{display:none}
+ .pur .txt{padding:40px 18px}
+ .hours{font-size:96px;margin-top:12px}
+ .clist{columns:2;column-gap:16px}
+ .clist li{font-size:13px;padding:9px 0}
+ .about .mark{width:84px;margin-bottom:18px}
+ .yrs{gap:24px}.yrs b{font-size:28px}
+ .contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .qr div{width:calc(50% - 9px)}
+ footer .wrap{padding:20px 18px 24px}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;background:light-dark(#fff,#0e1c15);border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom));gap:8px}
+ .mbar a{min-height:46px;display:flex;align-items:center;justify-content:center;font-weight:600;text-decoration:none;font-size:15px}
+ .mbar .a1{border:2px solid var(--g);color:var(--gt)}
+ .mbar .a2{background:var(--g);color:#fff}
+}
+
+
+/* 柔和高端版：参考 Dinesen、Bolon、Aesop 一类的克制、暖白、细字重风格 */
+:root{--g:#2f4a3c;--gd:#22362c;--sage:#8a9b88;--sand:#e9e2d4;--bg:light-dark(#faf8f4,#121a16);--cream:light-dark(#f2ede4,#18221c);--ink:light-dark(#2e2f2b,#e9e5da);--mute:light-dark(#7a7a72,#a7ada3);--line:light-dark(#e4ded2,#2b3630);--gt:light-dark(#2f4a3c,#a9c2ad)}
+body{font-weight:300;letter-spacing:.01em}
+h1,h2,h3{font-family:"Noto Serif SC","Songti SC",serif;font-weight:500;letter-spacing:.04em}
+h2{font-size:clamp(28px,3.2vw,40px)}
+b,strong{font-weight:500}
+.util{background:var(--sand);color:#6b6a60;font-size:12px;letter-spacing:.08em}.util b{color:#3c3d36;font-weight:500}
+.nav{background:light-dark(rgba(250,248,244,.92),rgba(18,26,22,.92));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.nav nav a{font-weight:400;font-size:14px;letter-spacing:.12em;color:light-dark(#4a4b45,#d8d4c9);padding:10px 14px}
+.nav nav a:hover{color:var(--gt);border-color:var(--sage)}
+.btn{font-weight:400;letter-spacing:.14em;font-size:14px;min-height:48px}
+.btn.p{background:var(--g)}.btn.p:hover{background:var(--gd)}
+.btn.w{border-width:1px}
+.more-link{font-weight:400;letter-spacing:.12em;font-size:14px;border-bottom-width:1px}
+.hero::before{background:linear-gradient(90deg,rgba(30,40,34,.72) 0%,rgba(30,40,34,.42) 45%,rgba(30,40,34,0) 78%)}
+.hero h1{font-weight:500;letter-spacing:.08em}
+.hero .kick{font-weight:300;letter-spacing:.3em;font-size:12px}
+.hero .sub{font-weight:300;letter-spacing:.06em}
+.pills span{border-color:#ffffff59;font-weight:300;letter-spacing:.1em;font-size:13px}
+.strip b,.common b,.tests b,.yrs b{font-family:"Noto Serif SC",serif;font-weight:500;color:var(--gt)}
+.strip b{font-size:clamp(24px,2.3vw,30px)}
+.pc h3{font-family:"Overpass","Noto Sans SC",sans-serif;font-weight:400;font-size:19px;letter-spacing:.02em}
+.pc h3 small{background:none;color:var(--sage);border:1px solid var(--sage);font-weight:400}
+.pc .chip{border-color:var(--bg)}
+.price b{font-weight:400;font-family:"Overpass",sans-serif}
+.sc::after{background:linear-gradient(180deg,transparent 50%,rgba(28,34,30,.55))}
+.sc b{font-family:"Noto Serif SC",serif;font-weight:500;letter-spacing:.1em}
+.bignum,.hours{font-family:"Noto Serif SC",serif;font-weight:500;color:var(--sage)}
+.bar i{background:light-dark(#ece6db,#202c25)}
+.bar i span{background:light-dark(#c9cfc3,#4b5a50)}
+.bar.hi i span{background:var(--sage)}.bar.hi{font-weight:500}
+.bar em{font-weight:400}
+.cgroup h3{font-family:"Noto Sans SC",sans-serif;font-weight:400;font-size:15px;letter-spacing:.16em;border-bottom:1px solid var(--sage)}
+.cc{background:light-dark(#fffdf9,#18221c)}
+a.cc:hover{border-color:var(--sage);box-shadow:0 18px 30px -24px rgba(40,50,40,.5)}
+.cc b{font-weight:500}
+.cc .go{font-weight:400;letter-spacing:.06em}
+.cc .ic{background:transparent}
+.pur .txt{background:#dfe3d8;color:#2e2f2b}
+.pur .lead{color:#5f625a}.pur ul{color:#3c3d36}.pur li::before{background:var(--g)}
+.row i{background:#c9cfc2}.row i span{background:#9aa597}.row.o i span{background:var(--g)}
+.save b{font-family:"Noto Serif SC",serif;font-weight:500;color:var(--g)}
+.save span{color:#5f625a!important}
+.reqs,.steps{border-top:1px solid var(--sage)}
+.reqs li::before{font-family:"Noto Serif SC",serif;font-weight:500;color:var(--sage)}
+.reqs b{font-weight:500}
+.steps li::before{background:none;border:1px solid var(--sage);color:var(--g);font-weight:400}
+.contact{background:#2c3a32}
+.contact h2{color:#f4efe5}
+.info span{color:#b5bfb2}.info em{color:#e3cf9f}
+.qr i{background:#ece5d8}
+footer{background:#222d27;color:#9ea89c}
+.mbar a{font-weight:400;letter-spacing:.1em}
+.mbar .a1{border-width:1px}
+
+
+/* 统一色调：全站只用暖白、浅米两种底色，绿色只用在细线、文字和按钮上 */
+:root{--sand:#ece6da}
+.util{background:var(--cream);color:var(--mute);border-bottom:1px solid var(--line)}
+.hero::before{background:linear-gradient(90deg,rgba(38,36,32,.66) 0%,rgba(38,36,32,.36) 45%,rgba(38,36,32,0) 78%)}
+@media(max-width:700px){.hero::before{background:linear-gradient(180deg,rgba(38,36,32,.35),rgba(38,36,32,.78))}}
+.pur .txt{background:var(--cream);color:var(--ink)}
+.pur .lead,.save span{color:var(--mute)!important}.pur ul{color:var(--ink)}
+.row i{background:light-dark(#e4ddd0,#26322b)}.row i span{background:light-dark(#cfc8ba,#4b5a50)}.row.o i span{background:var(--sage)}
+.save b{color:var(--gt)}
+.contact{background:var(--cream);color:var(--ink);border-top:1px solid var(--line)}
+.contact h2,.contact h3{color:var(--ink)}
+.info div{border-bottom:1px solid var(--line)}
+.info span{color:var(--mute)}.info em{color:var(--mute);font-style:italic}
+.qr div{color:var(--mute)}
+.qr i{background:var(--bg);border:1px solid var(--line);color:var(--mute)}
+footer{background:var(--bg);color:var(--mute);border-top:1px solid var(--line)}
+footer img{filter:none}
+.tbd{color:var(--mute);border-color:var(--line);font-style:italic}
+.cc.nolink .go{color:var(--mute)}
+.cert,.scenes,.cases{background:var(--cream)}
+.btn.p,.mbar .a2,.nav .btn{background:#3b4a40}
+.btn.p:hover{background:#2e3b33}
+.pc h3 small{color:var(--gt);border-color:var(--line)}
+
+
+/* 第二轮优化：提高可读性、统一节奏 */
+:root{--mute:light-dark(#65655d,#b3b8ad)}
+body{font-weight:400}
+.lead{font-size:16px;line-height:1.85}
+.eyebrow{display:block;font-family:Overpass,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:light-dark(#6f7d6c,#a9c2ad);margin-bottom:14px}
+.eyebrow+h2,.eyebrow+h3{margin-top:0}
+.feat li,.heat2 li,.heat2 p,.bc p,.dry,.pc .s,.policy p{font-size:15px}
+.feat b,.heat2 li b{font-size:16px}
+.bgrid.one{display:block}
+.bc.qcard{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);padding:0;gap:0;border:0;background:var(--bg)}
+.bc.qcard>img{aspect-ratio:auto;height:100%;min-height:340px;margin:0}
+.bc.qcard .qtxt{padding:clamp(24px,3.5vw,48px);display:flex;flex-direction:column;gap:16px;justify-content:center}
+.bc.qcard .qtxt>*{margin:0!important}
+.bc .lg{border:0;padding:0;height:auto}.bc .lg img{height:40px}
+.bc.qcard p{font-size:16px;line-height:1.85}
+.bc .more{border-bottom:1px solid var(--sage);align-self:flex-start;padding-bottom:2px}
+.bc.qcard:hover .more{color:var(--g)!important}
+.swnote{margin:14px 0 0;font-size:14px;color:var(--mute)}
+.picknote{margin:8px 24px 0;font-size:15px;color:var(--mute)}
+.pick li{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1.3fr)!important}
+.pick li.hd{font-size:13px;color:var(--mute);letter-spacing:.1em;padding-bottom:8px}.pick li.hd span{color:var(--mute)!important}
+.pick li span.c{color:var(--mute)!important;font-size:14px}.pick li span.r{color:var(--gt)}
+.pick li span:last-child{color:var(--mute)}
+@media(max-width:600px){.pick li{grid-template-columns:minmax(0,1fr)!important}.pick li.hd{display:none}.pick li span.c:empty{display:none}}
+.soonline{margin:18px 0 0;font-size:14px;color:var(--mute)}
+.pick{margin-top:28px}
+.qlogo{height:38px;margin-bottom:22px}
+.dry{background:var(--cream);border-left:0;padding:14px 18px!important;margin-top:24px}
+.reports{margin-top:48px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.reports summary{cursor:pointer;list-style:none;padding:20px 0;font-size:16px;display:flex;justify-content:space-between;align-items:center}
+.reports summary::-webkit-details-marker{display:none}
+.reports summary::after{content:"+";font-size:22px;color:var(--sage);font-weight:300}
+.reports[open] summary::after{content:"−"}
+.reports .sgs-h{margin-top:8px}
+.reports>.scroll{margin-bottom:28px}
+.series .srow{padding:18px 0}
+.sw figure{width:76px}.sw img{width:76px;height:76px}
+.qgal figcaption{font-size:13px;padding:10px 12px}
+@media(max-width:860px){.bc.qcard{grid-template-columns:minmax(0,1fr)}.bc.qcard>img{min-height:0;aspect-ratio:16/10;height:auto}}
+@media(max-width:700px){.sw figure{width:calc(25% - 9px)}.sw img{width:100%;height:auto}}
+
+
+/* 联系方式：柔和字色，去掉下划线 */
+.contact .wrap{align-items:start}
+.contact .info{margin-top:6px}
+.contact .info div{font-size:16px;color:light-dark(#55554d,#cfcabe);padding:18px 0}
+.contact .info span{color:light-dark(#9a978c,#8f958b);font-size:14px;letter-spacing:.08em}
+.contact .info a{color:inherit!important;text-decoration:none;transition:color .2s}
+.contact .info a:hover{color:var(--gt)!important}
+.contact .info .v{margin:0;display:flex;flex-wrap:wrap;gap:4px 1.6em}
+@media(min-width:861px){.contact .wrap{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
+
+
+.nav .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.nav .brand img{height:40px;width:auto;filter:none!important}
+.nav .brand b{font-family:"Noto Serif SC",serif;font-weight:500;font-size:20px;letter-spacing:.18em;line-height:1.1}
+.nav .brand small{display:block;font-family:Overpass,sans-serif;font-size:10px;letter-spacing:.32em;color:var(--mute);margin-top:3px}
+.dd{position:relative;display:flex}
+.dd>a::after{content:"";display:inline-block;width:5px;height:5px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg);margin:0 0 3px 8px}
+.dd .menu{display:none;position:absolute;top:100%;left:0;min-width:220px;background:var(--bg);border:1px solid var(--line);box-shadow:0 18px 30px -20px rgba(40,40,30,.35);padding:8px 0;z-index:40}
+.dd:hover .menu,.dd:focus-within .menu{display:block}
+.dd .menu a{display:block;padding:12px 20px!important;border:0!important}
+.dd .menu a small{display:block;font-size:12px;color:var(--mute);letter-spacing:.04em;margin-top:2px}
+.dd .menu a:hover{background:var(--cream)}
+.nav nav a.on{color:var(--gt)}
+@media(max-width:1100px){.nav .wrap{flex-wrap:nowrap!important;position:relative}.nav .btn{display:none}
+ .burger{display:grid!important;gap:5px;margin-left:auto;width:44px;height:44px;place-content:center;background:none;border:0;cursor:pointer}
+ .burger span{display:block;width:22px;height:2px;background:var(--ink);transition:transform .25s,opacity .25s}
+ .nav.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav.open .burger span:nth-child(2){opacity:0}.nav.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+ .nav nav{display:none!important;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:6px max(5vw,16px) 14px;order:initial;width:auto;overflow:visible;margin:0}
+ .nav.open nav{display:flex!important}
+ .nav nav a{padding:14px 4px!important;border-bottom:1px solid var(--line)!important;font-size:16px!important}
+ .dd{flex-direction:column}.dd>a::after{display:none}.dd .menu{display:block;position:static;border:0;box-shadow:none;padding:0 0 0 16px;background:transparent;min-width:0}}
+@media(max-width:700px){.nav .brand img{height:32px}.nav .brand b{font-size:17px}
+ .dd{flex-direction:column}.dd>a::after{display:none}.dd .menu{display:block;position:static;border:0;box-shadow:none;padding:0 0 0 16px;background:transparent;min-width:0}
+ .dd .menu a{padding:12px 4px!important;border-bottom:1px solid var(--line)!important}}
+.pagehero{position:relative;color:#fff;background:#2a2a25 center/cover no-repeat;min-height:min(560px,70vh);display:flex;align-items:flex-end}
+.pagehero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(38,36,32,.15) 30%,rgba(38,36,32,.72))}
+.pagehero .wrap{position:relative;width:100%;padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.pagehero h1{font-size:clamp(34px,4.6vw,60px);letter-spacing:.08em;margin:0}
+.pagehero p{margin:14px 0 0;font-size:clamp(16px,1.5vw,19px);color:#efebe2;max-width:34em}
+.pagehero .kick{font-family:Overpass,sans-serif;font-size:12px;letter-spacing:.3em;color:#e6e1d6;display:block;margin-bottom:14px}
+.pagehero img.lg{height:44px;width:auto;background:#fff;padding:8px 12px;margin-bottom:18px}
+.bgrid.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.bgrid.two .bc.qcard{display:flex;flex-direction:column}
+.bgrid.two .bc.qcard>img{aspect-ratio:16/10;min-height:0;height:auto}
+.bgrid.two .bc .lg{min-height:44px;display:flex;align-items:center}
+.bgrid.two .bc .lg img{height:38px}
+@media(max-width:760px){.bgrid.two{grid-template-columns:minmax(0,1fr)}}
+.ctaband{background:var(--cream);text-align:center}
+.ctaband h2{margin:0 0 10px}.ctaband p{color:var(--mute);margin:0 0 26px}
+.ctaband .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.ctaband .btn.w{color:var(--ink);border:1px solid var(--line);background:transparent}
+
+.heritage{background:var(--cream)}
+.tl{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:9px;border-top:1px solid var(--sage)}
+.tl li{position:relative;padding:30px 18px 0 0}
+.tl li::before{content:"";position:absolute;left:0;top:4px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:1px solid var(--g)}
+.tl b{display:block;font-family:"Noto Serif SC",serif;font-weight:500;font-size:26px;color:var(--gt);margin-bottom:8px}
+.tl span{font-size:14px;color:var(--mute);line-height:1.7}
+.parent{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:48px;background:var(--bg)}
+.parent div{padding:22px 24px;border-left:1px solid var(--line)}.parent div:first-child{border-left:0}
+.parent b{display:block;font-family:"Noto Serif SC",serif;font-weight:500;font-size:19px;margin-bottom:6px}
+.parent span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.tl{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}.tl::before{display:none}.parent{grid-template-columns:repeat(2,minmax(0,1fr))}.parent div:nth-child(3){border-left:0}}
+@media(max-width:600px){.tl{grid-template-columns:minmax(0,1fr)}.tl li{padding:0 0 0 26px}.tl li::before{top:10px}.tl b{font-size:22px;margin-bottom:2px}.parent{grid-template-columns:minmax(0,1fr)}.parent div{border-left:0;border-top:1px solid var(--line)}}
+.tests4{margin:6px 0 48px}
+.tests4 h3{font-family:"Noto Serif SC",serif;font-weight:500;font-size:20px;margin:0 0 6px}
+.tests4>p{margin:0 0 20px;color:var(--mute);font-size:15px}
+.tests4 .g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tests4 .g div{background:var(--bg);padding:22px 20px;border-top:2px solid var(--sage)}
+.tests4 .g em{display:block;font-style:normal;font-size:13px;color:var(--mute);letter-spacing:.1em}
+.tests4 .g b{display:block;font-family:"Noto Serif SC",serif;font-weight:500;font-size:28px;color:var(--gt);margin:6px 0}
+.tests4 .g strong{display:block;font-weight:500;font-size:16px;margin-bottom:6px}
+.tests4 .g span{font-size:14px;color:var(--mute);line-height:1.7}
+@media(max-width:900px){.tests4 .g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+</style>
+</head>
+<body>
+<div class="util"><div class="wrap"><span><b>英国保丽 Polysafe</b> 防滑地板中国总代理 · 自有品牌 TopSafe 妥护柔性安全地板</span><span>咨询热线 139 0227 2403 · 198 6081 2502</span></div></div>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="华昊通首页"><img src="assets/hht_green.png" alt="华昊通 HHT 标志" width="48" height="40"><span><b>华昊通</b><small>GUANGZHOU HHT</small></span></a>
+  <nav aria-label="主导航"><a href="index.html">首页</a><a href="index.html#aging">适老化改造</a><div class="dd"><a href="index.html#brands" class="on">品牌</a><div class="menu"><a href="polysafe.html">保丽 Polysafe<small>英国防滑地板 · 中国总代理</small></a><a href="topsafe.html">TopSafe 妥护<small>柔性安全地板 · 自有品牌</small></a></div></div><a href="polysafe.html#cases">全球案例</a><a href="polysafe.html#cert">认证</a><a href="index.html#join">招商加盟</a><a href="index.html#about">关于我们</a></nav>
+  <a class="btn p" href="index.html#contact">咨询报价</a>
+  <button class="burger" id="burger" aria-label="打开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+  <span class="kick">POLYSAFE · SINCE 1915</span>
+  <h1>源自英国，专注防滑</h1>
+  <p class="sub">湿态行走测试 · 滑倒几率低于百万分之一</p>
+  <div class="pills"><span>养老机构</span><span>医院</span><span>学校</span><span>住宅</span><span>卫浴</span><span>厨房</span></div>
+  <div class="btns"><a class="btn p" href="index.html#contact">免费咨询选型 →</a><a class="btn w" href="#products">查看产品系列</a></div>
+  <div class="made"><b>英国原装进口</b>UK MANUFACTURED</div>
+</div></section>
+<section class="strip" aria-label="核心卖点"><div class="wrap">
+  <div><b>10 年</b><span>工厂质保，寿命不低于 20 年</span></div>
+  <div><b>8 小时</b><span>厨卫旧改完工</span></div>
+  <div><b>50,000 转</b><span>耐磨测试 T 级</span></div>
+  <div><b>VOC≈0</b><span>100% 可回收材料</span></div>
+</div></section>
+<section class="heritage band" id="heritage"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Since 1915</span><h2>百年英伦品牌</h2><p class="lead">保丽 Polyflor 属于英国 James Halstead 集团，1915 年创立于曼彻斯特，至今仍由创始家族经营、在英国本土生产。</p></div></div>
+  <ol class="tl">
+    <li><b>1915</b><span>James Halstead 在英国曼彻斯特创立公司，最初生产防水棉布</span></li>
+    <li><b>1934</b><span>推出第一款地面材料，开始进入地板行业</span></li>
+    <li><b>1948</b><span>在伦敦证券交易所上市；40 年代末推出 Polyflor 塑胶地板</span></li>
+    <li><b>1983</b><span>推出 Polysafe 安全防滑地板</span></li>
+    <li><b>2006</b><span>获英国女王企业奖（国际贸易类）</span></li>
+    <li><b>今天</b><span>品牌口号 Covering the World，产品铺进全球数十个国家</span></li>
+  </ol>
+  <div class="parent">
+    <div><b>James Halstead plc</b><span>母公司，伦敦证券交易所 AIM 上市（代码 JHD）</span></div>
+    <div><b>英国曼彻斯特</b><span>总部与工厂所在地，英国本土制造</span></div>
+    <div><b>约 850 人</b><span>全球员工</span></div>
+    <div><b>8 个国家</b><span>设有子公司：澳洲、新西兰、加拿大、印度、马来西亚、德国、法国、瑞典</span></div>
+  </div>
+</div></section>
+<section class="band" id="products"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Polysafe PUR</span><h2>产品系列</h2><p class="lead">全部为 Polysafe PUR 通体抗污系列，终身防滑。按场所选型号，我们免费帮您推荐。</p></div><a class="more-link" href="index.html#contact">获取样板与色卡</a></div>
+  <p class="swipe-hint">左右滑动查看 6 个系列 →</p>
+  <div class="prods" id="prods"></div>
+  <div class="common"><div><b>2.0mm</b>统一厚度</div><div><b>2m × 20m</b>每卷 40㎡</div><div><b>EN 13845</b>耐磨 T 级</div><div><b>BBA 认证</b>10 年工厂质保</div></div>
+  <p class="morep"><b>更多系列：</b>Apex / Apex 55（R12 重度防滑，油污厨房、机修车间）、Quicklay（免胶快装）、Mosaic（珠光装饰）。价格为市场零售价，工程项目请联系报价。</p>
+</div></section>
+<section class="cases band" id="cases"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Projects worldwide</span><h2>全球应用案例</h2><p class="lead">从香港科技大学到切尔西足球俱乐部，从深圳罗湖口岸到澳洲私立医院，保丽 Polysafe 已经铺进全球数十个国家和地区的医院、学校、养老院和公共空间。</p></div></div>
+  <div class="qgal-wrap" style="margin-top:8px;margin-bottom:56px"><h3 class="qgal-h">华南理工大学附属实验学校（小学部）</h3>
+    <p class="lead" style="margin:-6px 0 18px">教学楼走廊、连廊和室外台阶整体铺设保丽防滑地板，台阶加装黄色防滑踏步条，孩子跑跳上下更安全。</p>
+    <div class="qgal">
+      <figure><img src="assets/pc_scut_gate.jpg" alt="华南理工大学附属实验学校（小学部）校门" loading="lazy"><figcaption>学校正门</figcaption></figure>
+      <figure><img src="assets/pc_scut_steps.jpg" alt="教学楼前台阶与走廊铺设保丽防滑地板" loading="lazy"><figcaption>教学楼台阶与走廊</figcaption></figure>
+      <figure><img src="assets/pc_scut_stairs.jpg" alt="室外台阶铺设保丽防滑地板并加装踏步条" loading="lazy"><figcaption>室外台阶</figcaption></figure>
+      <figure><img src="assets/pc_scut_walk.jpg" alt="教学楼连廊铺设保丽防滑地板" loading="lazy"><figcaption>连廊</figcaption></figure>
+      <figure><img src="assets/pc_scut_corridor.jpg" alt="教室外走廊铺设保丽防滑地板" loading="lazy"><figcaption>教室外走廊</figcaption></figure>
+      <figure><img src="assets/pc_scut_detail.jpg" alt="保丽防滑地板与台阶踏步条细节" loading="lazy"><figcaption>台阶细节</figcaption></figure>
+    </div>
+  </div>
+  <div class="qgal-wrap" style="margin-top:0;margin-bottom:56px"><h3 class="qgal-h">珠海横琴长隆马戏剧场</h3>
+    <p class="lead" style="margin:-6px 0 18px">马戏剧场的观众通道与表演巡游区铺设保丽防滑地板。演员、马匹和观众都在上面来回走动，对防滑和耐磨要求很高。</p>
+    <div class="qgal">
+      <figure><img src="assets/pc_clg_arena.jpg" alt="长隆马戏剧场观众通道铺设保丽防滑地板" loading="lazy"><figcaption>剧场观众通道</figcaption></figure>
+      <figure><img src="assets/pc_clg_clown.jpg" alt="马戏演员在保丽防滑地板上表演" loading="lazy"><figcaption>演出现场</figcaption></figure>
+      <figure class="t"><img src="assets/pc_clg_horse.jpg" alt="马术巡游经过保丽防滑地板通道" loading="lazy"><figcaption>马术巡游</figcaption></figure>
+      <figure><img src="assets/pc_clg_feet.jpg" alt="观众走在保丽防滑地板上" loading="lazy"><figcaption>地面近景</figcaption></figure>
+      <figure><img src="assets/pc_clg_aisle.jpg" alt="散场时观众通道" loading="lazy"><figcaption>散场通道</figcaption></figure>
+    </div>
+  </div>
+  <div class="qgal-wrap" style="margin-top:0;margin-bottom:56px"><h3 class="qgal-h">粤港澳大湾区（南沙区）儿童福利及权益保护示范基地</h3>
+    <p class="lead" style="margin:-6px 0 18px">接待大厅、儿童活动室和办公区都铺设了保丽防滑地板。用几种颜色拼出圆形、色带和图案，既防滑，也让空间更活泼。</p>
+    <div class="qgal">
+      <figure><img src="assets/pc_ns_lobby.jpg" alt="儿童福利基地接待大厅铺设保丽防滑地板" loading="lazy"><figcaption>接待大厅</figcaption></figure>
+      <figure><img src="assets/pc_ns_room.jpg" alt="儿童活动室铺设保丽防滑地板拼花" loading="lazy"><figcaption>儿童活动室</figcaption></figure>
+      <figure class="t"><img src="assets/pc_ns_play.jpg" alt="儿童活动区地面拼花" loading="lazy"><figcaption>活动区拼花</figcaption></figure>
+      <figure><img src="assets/pc_ns_office.jpg" alt="办公区铺设保丽防滑地板" loading="lazy"><figcaption>办公区</figcaption></figure>
+      <figure><img src="assets/pc_ns_detail.jpg" alt="保丽防滑地板色带拼接细节" loading="lazy"><figcaption>拼接细节</figcaption></figure>
+    </div>
+  </div>
+  <div class="qgal-wrap" style="margin-top:0;margin-bottom:56px"><h3 class="qgal-h">广州番禺长隆熊猫酒店 · 餐厅</h3>
+    <p class="lead" style="margin:-6px 0 18px">自助餐厅的用餐区和通道铺设保丽防滑地板，用几种颜色拼成弯弯的"小路"。餐厅地面常有水和油，带孩子的家庭多，防滑尤其重要。</p>
+    <div class="qgal">
+      <figure><img src="assets/pc_panda_ext.jpg" alt="广州长隆熊猫酒店外观" loading="lazy"><figcaption>酒店外观</figcaption></figure>
+      <figure><img src="assets/pc_panda_path.jpg" alt="餐厅通道铺设保丽防滑地板拼色小路" loading="lazy"><figcaption>餐厅通道</figcaption></figure>
+      <figure class="t"><img src="assets/pc_panda_aisle.jpg" alt="餐厅用餐区与通道铺设保丽防滑地板" loading="lazy"><figcaption>用餐区</figcaption></figure>
+      <figure><img src="assets/pc_panda_mural.jpg" alt="餐厅用餐区地面拼色" loading="lazy"><figcaption>用餐区拼色</figcaption></figure>
+      <figure><img src="assets/pc_panda_dine.jpg" alt="餐厅地面近景" loading="lazy"><figcaption>地面近景</figcaption></figure>
+    </div>
+  </div>
+  <div class="qgal-wrap" style="margin-top:0;margin-bottom:56px"><h3 class="qgal-h">香港科技大学（广州）· 体育馆及活动中心</h3>
+    <p class="lead" style="margin:-6px 0 18px">体育馆大堂、游泳馆入口和活动中心的长廊大面积铺设保丽防滑地板。游泳馆门口常有水渍，人流量也大，地面要防滑又要好打理。</p>
+    <div class="qgal">
+      <figure><img src="assets/pc_hkust_sign.jpg" alt="香港科技大学（广州）体育馆大堂" loading="lazy"><figcaption>体育馆大堂</figcaption></figure>
+      <figure><img src="assets/pc_hkust_pool.jpg" alt="游泳馆入口铺设保丽防滑地板" loading="lazy"><figcaption>游泳馆入口</figcaption></figure>
+      <figure><img src="assets/pc_hkust_win.jpg" alt="体育馆临窗大厅" loading="lazy"><figcaption>临窗大厅</figcaption></figure>
+      <figure><img src="assets/pc_hkust_lobby.jpg" alt="活动中心中庭铺设保丽防滑地板" loading="lazy"><figcaption>活动中心中庭</figcaption></figure>
+      <figure><img src="assets/pc_hkust_hall.jpg" alt="活动中心长廊" loading="lazy"><figcaption>活动中心长廊</figcaption></figure>
+      <figure><img src="assets/pc_hkust_walk.jpg" alt="活动中心走廊" loading="lazy"><figcaption>走廊</figcaption></figure>
+    </div>
+  </div>
+  <h3 style="font-size:20px;margin:0 0 16px">全球项目</h3>
+  <div class="gtabs" role="tablist" id="gtabs"></div>
+  <div id="gpanes"></div>
+  <h3 style="font-size:20px;margin-top:56px">参与共建 · 广州银发经济公共实验室</h3>
+  <p class="lead" style="margin-top:8px">实验室的适老化样板间使用了保丽防滑地板。</p>
+  <div class="labg"><img src="assets/lab_wall.jpg" alt="广州银发经济公共实验室" loading="lazy"><img src="assets/lab_1.jpg" alt="实验室适老化卫浴样板" loading="lazy"><img src="assets/lab_2.jpg" alt="实验室适老化居室样板" loading="lazy"><img src="assets/lab_3.jpg" alt="实验室适老化书房样板" loading="lazy"><img src="assets/lab_4.jpg" alt="实验室适老化卫浴设施" loading="lazy"></div>
+</div></section>
+<section class="scenes band" id="scenes"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Applications</span><h2>应用场景</h2><p class="lead">从养老院到家里的卫生间，哪里怕滑，哪里就适合 Polysafe。</p></div></div>
+  <p class="swipe-hint">左右滑动查看更多场景 →</p>
+  <div class="sgrid" id="sgrid"></div>
+</div></section>
+<section class="why band" id="why"><div class="wrap">
+  <div>
+    <span class="eyebrow">Why it matters</span><h2>滑倒，是最常见的工伤</h2>
+    <div class="bignum">30%</div>
+    <p class="lead">英国卫生安全局（HSE）2025 年统计：雇主上报的员工非致命伤害中，同一平面滑倒、绊倒、跌倒排名第一。在骨折等严重伤害里，这一比例达到 46%。</p>
+    <p class="lead">我国 60 岁以上人口已近 3 亿，老人跌倒更需要提前预防。</p>
+  </div>
+  <div>
+    <h3 style="font-size:17px;margin-bottom:18px">员工非致命伤害的主要事故类型（2024/25）</h3>
+    <div class="bars" id="bars"></div>
+    <p class="src">数据来源：英国卫生安全局 HSE《Kind of accident statistics in Great Britain, 2025》</p>
+  </div>
+</div></section>
+<section class="cert band" id="cert"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Certifications</span><h2>权威认证，每一项都可以查</h2><p class="lead">点击卡片，可跳转到发证机构或标准制定机构的官方网站，了解认证详情。</p></div></div>
+  <div class="tests4"><h3>合格的安全地板，必须同时通过四项测试</h3><p>只有四项全部达标，才能做到「终身防滑」，而不是新的时候防滑、用几年就滑。</p><div class="g">
+  <div><em>01 · HSE</em><b>≥36</b><strong>湿态摆锤测试</strong><span>英国卫生安全局首选的测试方法，模拟人在湿地面上行走，36 以上为低滑倒风险。</span></div>
+  <div><em>02 · DIN 51130</em><b>R10–R12</b><strong>斜坡测试</strong><span>测试员穿鞋在涂油的斜坡上行走，能站稳的角度越大，等级越高。</span></div>
+  <div><em>03 · 粗糙度</em><b>≥20μm</b><strong>表面粗糙度</strong><span>表面微观粗糙度达到 20 微米以上，水和油不容易形成「滑膜」。</span></div>
+  <div><em>04 · EN 13845</em><b>5 万转</b><strong>耐磨测试</strong><span>欧洲安全地板标准，磨损 5 万转后仍保持防滑，确保长期有效。</span></div>
+</div></div>
+  <div id="certs"></div>
+</div></section>
+<section class="pur" id="pur">
+  <div class="img" role="img" aria-label="Polysafe Quattro 淋浴间实景"></div>
+  <div class="txt">
+    <span class="eyebrow">PUR technology</span><h2>PUR 通体抗污，日常拖地就能保持如新</h2>
+    <p class="lead">紫外线加固、全渗透型 PUR 抗污技术，污渍不易渗入，同类产品中抗污性能最佳。</p>
+    <ul><li>番茄酱、咖喱、10% 硫酸放 24 小时，清水即可冲净</li><li>不需要打蜡，打蜡反而会降低防滑性</li><li>少用化学清洁剂，省水省电更环保</li></ul>
+    <div class="rows">
+      <div class="row"><div><span>传统防滑地板 · 100㎡ 每年维护</span><b>£2,303</b></div><i><span style="width:100%"></span></i></div>
+      <div class="row o"><div><span>Polysafe PUR</span><b>£919</b></div><i><span style="width:39.9%"></span></i></div>
+    </div>
+    <div class="save"><b>省 60%</b><span style="color:#d2e3d8;font-size:14px">15 年累计约 £13,785，对比 £34,548（英国测算）</span></div>
+  </div>
+</section>
+<section class="inst band" id="install"><div class="wrap">
+  <div>
+    <span class="eyebrow">Installation</span><h2>厨卫旧改，当天完工</h2>
+    <div class="hours">8<small>小时内</small></div>
+    <p class="lead">可直接铺在瓷砖、石材、水泥地面上，不用砸砖，老人家里改造当天就能用。批量改造按实际情况制定工期。</p>
+  </div>
+  <div>
+    <h3 style="font-size:18px;margin-bottom:14px">施工要求</h3>
+    <ol class="reqs">
+      <li><div><b>基层平整坚硬</b><span>瓷砖、石材、水泥地面均可，不能有裂缝、翻砂、空鼓</span></div></li>
+      <li><div><b>新找平地面要干透</b><span>充分养护，基层含水率低于 4%</span></div></li>
+      <li><div><b>无渗水隐患</b><span>改造地面要先确认基层不渗水</span></div></li>
+      <li><div><b>空气湿度</b><span>施工时控制在 75% 以下</span></div></li>
+      <li><div><b>施工温度</b><span>15–35℃ 最佳，低于 10℃ 不建议施工</span></div></li>
+    </ol>
+  </div>
+</div></section>
+<section class="ctaband band"><div class="wrap">
+  <h2>免费咨询，上门量尺</h2><p>告诉我们您的场地和需求，华昊通为您推荐最合适的地板方案。</p>
+  <div class="btns"><a class="btn p" href="index.html#contact">联系我们 →</a><a class="btn w" href="tel:13902272403">致电 139 0227 2403</a></div>
+</div></section>
+
+<div class="mbar"><a class="a1" href="tel:13902272403">电话咨询</a><a class="a2" href="index.html#contact">免费咨询报价</a></div>
+<footer><div class="wrap"><a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit"><img src="assets/hht_green.png" alt="华昊通 HHT" style="height:30px">华昊通</a><span>© 2005–2026 广州华昊通装饰有限公司 · 英国保丽 Polysafe 防滑地板中国总代理 · 自有品牌 TopSafe 妥护柔性安全地板</span></div></footer>
+
+<script>
+{
+for(const t of document.querySelectorAll('.stack')){const h=[...t.querySelectorAll('thead th')].map(x=>x.textContent);t.querySelectorAll('tbody tr').forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=h[i]||''))}
+const nv=document.querySelector('.nav'),bg=document.getElementById('burger');bg.addEventListener('click',()=>{const o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o)});nv.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{nv.classList.remove('open');bg.setAttribute('aria-expanded',false)}));
+const P=[
+ {id:"standard",n:"Standard PUR",s:"经典碎点 · 摆锤 36+",r:"R10",u:"厨卫干区为主，适合所有室内场所",p:538},
+ {id:"quattro",n:"Quattro PUR",s:"赤脚防滑 · 摆锤 50+",r:"R11",u:"淋浴间首选，赤脚测试 Class B 级",p:618},
+ {id:"astral",n:"Astral PUR",s:"多彩星点 · 摆锤 36+",r:"R10",u:"厨卫干区为主，装饰性强",p:558},
+ {id:"verona",n:"Verona PUR Original",s:"柔和碎花 · 摆锤 36+",r:"R10",u:"厨卫干区为主，颜色最丰富",p:588},
+ {id:"verona-pure",n:"Verona PUR Pure Colours",s:"纯色 · 摆锤 45+",r:"R11",u:"厨卫干、湿区都适用",p:598},
+ {id:"wood",n:"Wood fx PUR",s:"仿木纹 · 摆锤 36+",r:"R10",u:"卧室、客厅，温馨自然",p:880}];
+(document.getElementById('prods')||{}).innerHTML=P.map(x=>`<a class="pc" href="index.html#contact"><div class="ph"><img src="assets/room_${x.id}.jpg" alt="${x.n} 应用场景" loading="lazy"><div class="chip"><img src="assets/tex_${x.id}.jpg" alt=""></div></div><div class="bd"><h3>${x.n}<small>${x.r}</small></h3><div class="s">${x.s} · 2.0mm</div><p>${x.u}</p><div class="price"><span>市场零售价</span><b>¥${x.p}<small> /㎡</small></b></div></div></a>`).join('');
+
+const S=[["sec_health.jpg","医院","防滑、抑菌、易清洁"],["room_verona.jpg","养老机构","降低老人跌倒风险"],["room_astral.jpg","诊所","耐污，消毒液也不怕"],["sec_housing.jpg","住宅","卧室客厅用仿木纹"],["room_verona-pure.jpg","病房与卫浴","湿区也稳稳当当"],["room_standard.jpg","厨房","油水不打滑"]];
+(document.getElementById('sgrid')||{}).innerHTML=S.map(([i,t,d])=>`<div class="sc"><img src="assets/${i}" alt="${t}实景" loading="lazy"><div><b>${t}</b><span>${d}</span></div></div>`).join('');
+
+const G=[
+ ["防滑与安全",[
+  {i:"c_bba.png",n:"英国 BBA 认证",d:"英国建筑产品认证机构 BBA 颁发的 Agrément 证书（编号 04/4174），评估防滑、防火与耐久性，质量保证 10 年。",u:"https://www.bbacerts.co.uk/services/product-certification/bba-agrement-certificate/"},
+  {i:"c_50.png",n:"摆锤防滑测试 50+",d:"英国卫生安全局（HSE）首选的地面防滑测试方法。湿态摆锤值 36 以上即为低滑倒风险。",u:"https://www.hse.gov.uk/slips/"},
+  {i:"c_uksrg.png",n:"英国防滑研究组指南",d:"摆锤测试与表面粗糙度的评估方法，依照英国防滑研究组（UKSRG）发布的指南执行。",u:"https://www.ukslipresistance.org.uk/"}]],
+ ["室内空气质量",[
+  {i:"c_iac.png",n:"室内空气金级认证",d:"Eurofins 的 Indoor Air Comfort Gold，是欧洲 VOC 低排放要求最严格的产品认证之一。",u:"https://www.eurofins.com/en/consumer-product-testing/construction/indoor-air-comfort-certification/indoor-air-comfort-gold-certification/"},
+  {i:"c_floorscore.png",n:"北美 FloorScore 认证",d:"由 SCS 与美国弹性地板协会（RFCI）共同制定的地板室内空气质量认证，按加州 01350 标准检测。",u:"https://zh.scsglobalservices.com/services/floorscore"},
+  {i:"c_uba.png",n:"德国 AgBB 低排放",d:"德国联邦环境署下属委员会制定的建材 VOC 健康评估方案，测试舱检测 28 天。",u:"https://www.umweltbundesamt.de/en/topics/health/commissions-working-groups/committee-for-health-related-evaluation-of-building"}]],
+ ["环保与可持续",[
+  {i:"c_bre.png",n:"BRE 绿色指南 A+ 级",d:"英国建筑研究院 BRE 的《绿色建材指南》，按全生命周期环境影响从 A+ 到 E 评级，A+ 为最高。",u:"https://bregroup.com/products/green-guide"},
+  {i:"c_epd.png",n:"EPD 环境产品声明",d:"按 EN 15804 标准发布的环境产品声明，公开产品全生命周期的环境数据。",u:"https://ibu-epd.com/en/"},
+  {i:"c_recofloor.png",n:"Recofloor 回收计划",d:"保丽与 Altro 在英国发起的旧 PVC 地板回收计划，废料可再生为新地板。",u:"https://www.recofloor.org/"}]],
+ ["品牌与行业",[
+  {i:"c_pur.png",n:"Polysafe PUR 抗污",d:"保丽独有的通体 PUR 抗污技术，日常拖地即可清洁，节省约 60% 维护费用。",u:"https://polyflor.com.hk/products/polysafe-standard/"},
+  {i:"c_riba.png",n:"英国皇家建筑师学会 CPD",d:"保丽的防滑地板课程获英国皇家建筑师学会（RIBA）认可，作为建筑师继续教育内容。",u:"https://www.ribacpd.com/"},
+  {i:"c_yinling.png",n:"银龄品标",d:"保丽防滑弹性地板是首个获得银龄品标认证的弹性地板产品，适用于养老机构与居家适老化改造。",u:""}]]];
+(document.getElementById('certs')||{}).innerHTML=G.map(([g,L])=>`<div class="cgroup"><h3>${g}</h3><div class="cards">${L.map(c=>{const host=c.u?new URL(c.u).hostname.replace('www.',''):'';const inner=`<span class="ic"><img src="assets/${c.i}" alt="${c.n} 标志"></span><span><b>${c.n}</b><p>${c.d}</p><span class="go">${c.u?'查看官网 ↗':'官网待补充'}<small>${host}</small></span></span>`;return c.u?`<a class="cc" href="${c.u}" target="_blank" rel="noopener">${inner}</a>`:`<div class="cc nolink">${inner}</div>`}).join('')}</div></div>`).join('');
+
+const B=[["同一平面滑倒、绊倒、跌倒",30,1],["搬运、举起或携带时受伤",17],["被移动物体击中",10],["暴力行为",10],["高处坠落",8]];
+(document.getElementById('bars')||{}).innerHTML=B.map(([t,v,h])=>`<div class="bar${h?' hi':''}"><span>${t}</span><i><span style="width:${v/30*100}%"></span></i><em>${v}%</em></div>`).join('');
+
+const GC=[
+ ["中国",[["cn_hkust","香港科技大学（广州）","学校"],["cn_qianhai","广州前海人寿医院","医院"],["cn_luohu","深圳罗湖口岸","香港过境区"],["cn_chimelong","珠海长隆","马戏剧院"],["cn_lecong","佛山乐从养老院","养老院"],["cn_sas","上海美国学校","游泳馆"],["cn_scut","华南理工大学附属小学","学校"],["cn_gac","广汽乘用车总部","展厅"]],
+  "<b>更多国内项目</b>深圳大学总医院（净化区）· 广西桂林医学院第二附属医院 · 美中宜和医院 · 安徽芜湖中医医院 · 华南理工大学 · 华师海珠双语学校 · 苏州领科海外学校 · 深圳展华国际学校 · 广州天河五山街养老服务中心 · 广州海珠区福利院 · 上海市松江区福利院 · 广州长隆熊猫酒店 · 珠海长隆 · 山西太原机场 · 大连现代轨道交通电车厂 · 上海光明乳业 · 福建古田会议展览馆"],
+ ["亚洲",[["as_bali","巴厘岛机场","印度尼西亚"],["as_columbia","Columbia 亚洲医院","印度尼西亚"],["as_cosdent","Cosdent 牙科诊所","泰国"],["as_paon","PAON 建筑事务所","泰国"],["as_madden","Steve Madden 零售店","马来西亚"],["as_bonia","Bonia 零售店","马来西亚"],["as_pow","POW 办公室","马来西亚"],["as_slr","SLR 办公室","印度尼西亚"]],
+  "<b>更多</b>IGB 早教中心（马来西亚）· Baskin Robbins 餐厅（马来西亚）· ASAL Lelaki 零售店（马来西亚）"],
+ ["欧洲",[["eu_chelsea","切尔西足球俱乐部","英国"],["eu_mancity","曼城足球俱乐部","英国"],["eu_millennium","千禧体育场","英国 · 卡迪夫"],["eu_cardiff","卡迪夫国际游泳馆","英国"],["eu_adriatic","Adriatic 泳池","英国"],["eu_birmingham","Birmingham Park 休闲中心","英国"],["eu_cwmgelli","Cwmgelli Lodge 养老院","英国"],["eu_winchcombe","Winchcombe Place 养老院","英国"]],
+  "<b>更多</b>伯恩茅斯皇家医院 · 唐卡斯特皇家医院 · 谢菲尔德儿童医院 · Radisson Blu 酒店后厨（英国）· Caceres 护理中心（西班牙）"],
+ ["澳洲 · 新西兰",[["oc_knox","Knox 私立医院","澳大利亚"],["oc_hope","The Doctors Hope Island 医院","澳大利亚"],["oc_dunedin","达尼丁机场","新西兰"],["oc_dromana","Dromana Sanctuary 早教中心","澳大利亚"],["oc_wooss","Wooss 餐厅","澳大利亚"],["oc_angel","Angel Body 珠宝店","澳大利亚"]],
+  "<b>更多</b>Clayton 养老院（墨尔本）· Bannockburn 牙科诊所 · Moama &amp; District 学前教育学校"],
+ ["美洲 · 海上",[["am_royal","皇家加勒比邮轮","海上"]],
+  "<b>美国</b>Bellevue 医院 · 儿童专科医院 · Edinboro 大学 · Indian Nations 大学 · Ramsey 高中 · Brick Memorial 高中 · First Presbyterian 教堂"]];
+(document.getElementById('gtabs')||{}).innerHTML=GC.map((g,i)=>`<button role="tab" aria-selected="${i==0}" data-i="${i}">${g[0]}</button>`).join('');
+(document.getElementById('gpanes')||{}).innerHTML=GC.map((g,i)=>`<div class="gpane${i==0?' on':''}"><div class="ggrid">${g[1].map(([f,n,d])=>`<figure><img src="assets/gc_${f}.jpg" alt="${n}" loading="lazy"><figcaption>${n}<small>${d}</small></figcaption></figure>`).join('')}</div><p class="gmore">${g[2]}</p></div>`).join('');
+document.getElementById('gtabs')&&document.getElementById('gtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;document.querySelectorAll('#gtabs button').forEach((x,j)=>x.setAttribute('aria-selected',j==i));document.querySelectorAll('.gpane').forEach((p,j)=>p.classList.toggle('on',j==i))});
+
+}
+
+const QS={stone:['70-111','70-112','70-113','70-114','70-115','X-1017','X-1018','X-1019','X-308','X-309'],wood:['M-3010','M-3011','M-408','M-409'],carpet:['D-4611','D-5607','D-5608','D-5609','D-101','D-102','D-103']};
+for(const k in QS){const el=document.getElementById('sw-'+k);if(el)el.innerHTML=QS[k].map(n=>`<figure><img src="assets/qs_${n}.jpg" alt="妥护 ${n}" loading="lazy"><figcaption>${n}</figcaption></figure>`).join('')}
+</script>
+</body>
+</html>
